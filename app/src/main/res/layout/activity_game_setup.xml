@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:orientation="vertical"
+  android:padding="16dp"
+  android:gravity="center">
+
+  <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="Scrabble Game"
+    android:textSize="24sp"
+    android:textStyle="bold"
+    android:layout_marginBottom="32dp" />
+
+  <EditText
+    android:id="@+id/player_name_edit"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Enter your name"
+    android:layout_marginBottom="16dp" />
+
+  <Button
+    android:id="@+id/host_game_button"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Host New Game"
+    android:layout_marginBottom="16dp" />
+
+  <TextView
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:text="- OR -"
+    android:layout_marginBottom="16dp" />
+
+  <EditText
+    android:id="@+id/host_ip_edit"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Host IP Address"
+    android:layout_marginBottom="8dp" />
+
+  <EditText
+    android:id="@+id/host_port_edit"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:hint="Port"
+    android:inputType="number"
+    android:layout_marginBottom="16dp" />
+
+  <Button
+    android:id="@+id/join_game_button"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Join Game" />
+
+</LinearLayout>

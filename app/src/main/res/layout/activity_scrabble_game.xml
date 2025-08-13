@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+  android:layout_width="match_parent"
+  android:layout_height="match_parent"
+  android:orientation="vertical"
+  android:padding="8dp">
+
+  <LinearLayout
+    android:id="@+id/players_layout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal" />
+
+  <TextView
+    android:id="@+id/current_player_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Current player: "
+    android:textSize="16sp"
+    android:padding="4dp" />
+
+  <TextView
+    android:id="@+id/score_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Scores: "
+    android:textSize="14sp"
+    android:padding="4dp" />
+
+  <TextView
+    android:id="@+id/bag_count_text"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:text="Tiles remaining: 100"
+    android:textSize="14sp"
+    android:padding="4dp" />
+
+  <com.softwyx.scrabla.ui.views.ScrabbleBoardView
+    android:id="@+id/board_view"
+    android:layout_width="match_parent"
+    android:layout_height="0dp"
+    android:layout_weight="1" />
+
+  <com.softwyx.scrabla.ui.views.PlayerRackView
+    android:id="@+id/rack_view"
+    android:layout_width="match_parent"
+    android:layout_height="100dp"
+    android:layout_marginTop="8dp" />
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginTop="8dp">
+
+    <Button
+      android:id="@+id/commit_move_button"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:text="Commit Move"
+      android:layout_marginEnd="4dp" />
+
+    <Button
+      android:id="@+id/clear_move_button"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:text="Clear Move"
+      android:layout_marginStart="4dp" />
+
+  </LinearLayout>
+
+  <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:layout_marginTop="4dp">
+
+    <Button
+      android:id="@+id/pass_button"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:text="Pass"
+      android:layout_marginEnd="4dp" />
+
+    <Button
+      android:id="@+id/exchange_tiles_button"
+      android:layout_width="0dp"
+      android:layout_height="wrap_content"
+      android:layout_weight="1"
+      android:text="Exchange Tiles"
+      android:layout_marginStart="4dp" />
+
+  </LinearLayout>
+
+</LinearLayout>
